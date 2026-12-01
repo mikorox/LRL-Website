@@ -78,7 +78,7 @@ export default async function TeamDetailPage({
       <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16 space-y-14">
         <div>
           <h2 className="font-accent text-2xl text-gold-light mb-4">About the Team</h2>
-          <p className="text-white/80 leading-relaxed max-w-3xl">{team.bio}</p>
+          <p className="text-white/80 leading-relaxed max-w-3xl whitespace-pre-line">{team.bio}</p>
         </div>
 
         <div>
