@@ -8,7 +8,12 @@
     "colorSecondary": "#e4b277",
     "tagline": "Capital pride, forged on the water.",
     "bio": "Team profile coming soon.",
-    "socials": { "instagram": "", "facebook": "", "youtube": "", "tiktok": "" },
+    "socials": {
+      "instagram": "",
+      "facebook": "",
+      "youtube": "",
+      "tiktok": ""
+    },
     "squad": [],
     "partners": []
   },
@@ -21,7 +26,12 @@
     "colorSecondary": "#e4b277",
     "tagline": "Wild currents, fearless crews.",
     "bio": "Team profile coming soon.",
-    "socials": { "instagram": "", "facebook": "", "youtube": "", "tiktok": "" },
+    "socials": {
+      "instagram": "",
+      "facebook": "",
+      "youtube": "",
+      "tiktok": ""
+    },
     "squad": [],
     "partners": []
   },
@@ -33,8 +43,13 @@
     "colorPrimary": "#178e93",
     "colorSecondary": "#e4b277",
     "tagline": "Guarding the line since day one.",
-    "bio": "Team profile coming soon.",
-    "socials": { "instagram": "", "facebook": "", "youtube": "", "tiktok": "" },
+    "bio": "Born from the ramparts of The Fort Exchange, Galle Galleons is the Lanka Rowing League’s only women-owned franchise. Co-founded by Minsandee Kalutotage and Seyara Alwis, the club was built from the ground up on three core pillars: Grit, Crew, and Groundedness.\n\nWe believe elite rowing isn't just about individual talent; it’s about absolute trust in the boat. Entering our inaugural season, the Galleons bring a hungry squad, an uncompromising standard, and a quiet confidence that lets our rowing do the talking.",
+    "socials": {
+      "instagram": "https://www.instagram.com/gallegalleons",
+      "facebook": "",
+      "youtube": "",
+      "tiktok": "https://www.tiktok.com/@galle.galleons?_r=1&_t=ZS-98xCK3TmHzD"
+    },
     "squad": [],
     "partners": []
   },
@@ -47,7 +62,12 @@
     "colorSecondary": "#e4b277",
     "tagline": "Crowned by tradition, built to win.",
     "bio": "Team profile coming soon.",
-    "socials": { "instagram": "", "facebook": "", "youtube": "", "tiktok": "" },
+    "socials": {
+      "instagram": "",
+      "facebook": "",
+      "youtube": "",
+      "tiktok": ""
+    },
     "squad": [],
     "partners": []
   },
@@ -60,7 +80,12 @@
     "colorSecondary": "#e4b277",
     "tagline": "Roaring out of the rock fortress.",
     "bio": "Team profile coming soon.",
-    "socials": { "instagram": "", "facebook": "", "youtube": "", "tiktok": "" },
+    "socials": {
+      "instagram": "",
+      "facebook": "",
+      "youtube": "",
+      "tiktok": ""
+    },
     "squad": [],
     "partners": []
   },
@@ -73,7 +98,12 @@
     "colorSecondary": "#e4b277",
     "tagline": "Ocean born, game driven.",
     "bio": "Team profile coming soon.",
-    "socials": { "instagram": "", "facebook": "", "youtube": "", "tiktok": "" },
+    "socials": {
+      "instagram": "",
+      "facebook": "",
+      "youtube": "",
+      "tiktok": ""
+    },
     "squad": [],
     "partners": []
   }
