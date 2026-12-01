@@ -42,6 +42,7 @@ CREATE TABLE IF NOT EXISTS teams (
   social_facebook VARCHAR(500) NOT NULL DEFAULT '',
   social_youtube VARCHAR(500) NOT NULL DEFAULT '',
   social_tiktok VARCHAR(500) NOT NULL DEFAULT '',
+  social_website VARCHAR(500) NOT NULL DEFAULT '',
   squad JSON,
   partners JSON
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;

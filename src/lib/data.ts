@@ -13,6 +13,7 @@ type TeamRow = {
   social_facebook: string;
   social_youtube: string;
   social_tiktok: string;
+  social_website: string;
   squad: { name: string; role: string }[] | string;
   partners: string[] | string;
 };
@@ -158,6 +159,7 @@ function teamFromRow(r: TeamRow): Team {
       facebook: r.social_facebook,
       youtube: r.social_youtube,
       tiktok: r.social_tiktok,
+      website: r.social_website,
     },
     squad: parseJsonColumn(r.squad, []),
     partners: parseJsonColumn(r.partners, []),
@@ -259,6 +261,7 @@ export type Team = {
     facebook: string;
     youtube: string;
     tiktok: string;
+    website: string;
   };
   squad: { name: string; role: string }[];
   partners: string[];

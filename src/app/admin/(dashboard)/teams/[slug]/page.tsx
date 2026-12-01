@@ -57,6 +57,7 @@ export default async function EditTeamPage({
             <TextField label="Facebook" name="facebook" defaultValue={team.socials.facebook} />
             <TextField label="YouTube" name="youtube" defaultValue={team.socials.youtube} />
             <TextField label="TikTok" name="tiktok" defaultValue={team.socials.tiktok} />
+            <TextField label="Website" name="website" defaultValue={team.socials.website} />
           </div>
         </div>
 

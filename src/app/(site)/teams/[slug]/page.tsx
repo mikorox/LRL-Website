@@ -1,5 +1,5 @@
 import { notFound } from "next/navigation";
-import { FaInstagram, FaFacebook, FaYoutube, FaTiktok } from "react-icons/fa";
+import { FaInstagram, FaFacebook, FaYoutube, FaTiktok, FaGlobe } from "react-icons/fa";
 import TeamCrest from "@/components/TeamCrest";
 import { getSettings, getTeamBySlug } from "@/lib/data";
 import { getLeagueHubSquad } from "@/lib/leaguehub";
@@ -27,6 +27,7 @@ export default async function TeamDetailPage({
     { href: team.socials.facebook, label: "Facebook", Icon: FaFacebook },
     { href: team.socials.youtube, label: "YouTube", Icon: FaYoutube },
     { href: team.socials.tiktok, label: "TikTok", Icon: FaTiktok },
+    { href: team.socials.website, label: "Website", Icon: FaGlobe },
   ].filter((s) => s.href);
 
   return (

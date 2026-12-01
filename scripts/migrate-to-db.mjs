@@ -55,17 +55,18 @@ async function main() {
     const t = teams[i];
     await conn.execute(
       `INSERT INTO teams (slug, sort_order, name, city, logo, color_primary, color_secondary,
-         tagline, bio, social_instagram, social_facebook, social_youtube, social_tiktok, squad, partners)
-       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+         tagline, bio, social_instagram, social_facebook, social_youtube, social_tiktok, social_website, squad, partners)
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
        ON DUPLICATE KEY UPDATE
          sort_order=VALUES(sort_order), name=VALUES(name), city=VALUES(city), logo=VALUES(logo),
          color_primary=VALUES(color_primary), color_secondary=VALUES(color_secondary),
          tagline=VALUES(tagline), bio=VALUES(bio), social_instagram=VALUES(social_instagram),
          social_facebook=VALUES(social_facebook), social_youtube=VALUES(social_youtube),
-         social_tiktok=VALUES(social_tiktok), squad=VALUES(squad), partners=VALUES(partners)`,
+         social_tiktok=VALUES(social_tiktok), social_website=VALUES(social_website), squad=VALUES(squad), partners=VALUES(partners)`,
       [
         t.slug, i, t.name, t.city, t.logo, t.colorPrimary, t.colorSecondary, t.tagline, t.bio,
         t.socials.instagram, t.socials.facebook, t.socials.youtube, t.socials.tiktok,
+        t.socials.website || "",
         JSON.stringify(t.squad || []), JSON.stringify(t.partners || []),
       ]
     );

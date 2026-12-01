@@ -48,6 +48,7 @@ export async function updateTeam(formData: FormData) {
       facebook: String(formData.get("facebook") || ""),
       youtube: String(formData.get("youtube") || ""),
       tiktok: String(formData.get("tiktok") || ""),
+      website: String(formData.get("website") || ""),
     },
     partners: parseList(String(formData.get("partners") || "")),
     squad: parseLines(String(formData.get("squad") || "")),
@@ -55,12 +56,12 @@ export async function updateTeam(formData: FormData) {
 
   await execute(
     `UPDATE teams SET name=?, city=?, logo=?, color_primary=?, color_secondary=?, tagline=?, bio=?,
-       social_instagram=?, social_facebook=?, social_youtube=?, social_tiktok=?, squad=?, partners=?
+       social_instagram=?, social_facebook=?, social_youtube=?, social_tiktok=?, social_website=?, squad=?, partners=?
      WHERE slug=?`,
     [
       team.name, team.city, team.logo, team.colorPrimary, team.colorSecondary, team.tagline,
       team.bio, team.socials.instagram, team.socials.facebook, team.socials.youtube,
-      team.socials.tiktok, JSON.stringify(team.squad), JSON.stringify(team.partners), slug,
+      team.socials.tiktok, team.socials.website, JSON.stringify(team.squad), JSON.stringify(team.partners), slug,
     ]
   );
 
