@@ -237,17 +237,9 @@ export default async function Home() {
             <h2 className="font-accent text-4xl sm:text-5xl leading-[0.95] mb-6">
               {settings.registrationHeading}
             </h2>
-            <p className="max-w-md text-white/70 text-base sm:text-lg leading-relaxed mb-8">
+            <p className="max-w-md text-white/70 text-base sm:text-lg leading-relaxed">
               {settings.registrationSubtitle}
             </p>
-            <a
-              href="https://tickets.eventistrysports.com/events/lanka-rowing-league-26"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center rounded-sm bg-gold-light px-8 py-4 text-xs font-bold uppercase tracking-widest text-navy-950 hover:bg-gold transition-colors"
-            >
-              Buy Tickets
-            </a>
           </div>
         </div>
       </section>
