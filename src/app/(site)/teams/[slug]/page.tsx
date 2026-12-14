@@ -90,17 +90,17 @@ export default async function TeamDetailPage({
               {squad.map((p) => (
                 <li
                   key={p.name}
-                  className="relative overflow-hidden rounded-sm border border-navy-line"
+                  className="relative flex flex-col justify-end overflow-hidden rounded-sm border border-navy-line"
                   style={{
                     background: `linear-gradient(135deg, ${team.colorPrimary}59 0%, #021329 80%)`,
                   }}
                 >
                   {team.logo && (
                     <div
-                      className="pointer-events-none absolute -right-8 top-1/2 -translate-y-1/2 h-28 w-28 opacity-20"
+                      className="pointer-events-none absolute inset-0 opacity-25"
                       style={{
                         backgroundImage: `url(${team.logo})`,
-                        backgroundSize: "contain",
+                        backgroundSize: "115%",
                         backgroundRepeat: "no-repeat",
                         backgroundPosition: "center",
                       }}
@@ -113,10 +113,10 @@ export default async function TeamDetailPage({
                       src={p.imageUrl}
                       alt={p.name}
                       loading="lazy"
-                      className="relative block aspect-[4/5] w-full object-cover object-top"
+                      className="relative block aspect-[4/5] w-full object-cover object-top [mask-image:linear-gradient(to_bottom,black_60%,transparent)]"
                     />
                   )}
-                  <div className="relative flex items-center p-4 min-h-20">
+                  <div className="relative flex items-center justify-center p-4 min-h-20 text-center">
                     <p className="font-semibold text-sm sm:text-base leading-snug">{p.name}</p>
                   </div>
                 </li>
