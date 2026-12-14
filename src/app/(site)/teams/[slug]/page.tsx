@@ -97,10 +97,10 @@ export default async function TeamDetailPage({
                 >
                   {team.logo && (
                     <div
-                      className="pointer-events-none absolute inset-0 opacity-25"
+                      className="pointer-events-none absolute right-0 top-4 w-[140%] aspect-square translate-x-1/2 opacity-30 [mask-image:linear-gradient(to_bottom,black_45%,transparent_90%)]"
                       style={{
                         backgroundImage: `url(${team.logo})`,
-                        backgroundSize: "115%",
+                        backgroundSize: "contain",
                         backgroundRepeat: "no-repeat",
                         backgroundPosition: "center",
                       }}
