@@ -107,17 +107,17 @@ export default async function TeamDetailPage({
                       aria-hidden="true"
                     />
                   )}
-                  <div className="relative flex items-center gap-3 p-4 min-h-20">
-                    {settings.showPlayerPhotos && p.imageUrl && (
-                      // eslint-disable-next-line @next/next/no-img-element
-                      <img
-                        src={p.imageUrl}
-                        alt=""
-                        loading="lazy"
-                        className="h-12 w-12 shrink-0 rounded-full object-cover border border-white/20"
-                      />
-                    )}
-                    <p className="font-semibold text-sm leading-snug">{p.name}</p>
+                  {settings.showPlayerPhotos && p.imageUrl && (
+                    // eslint-disable-next-line @next/next/no-img-element
+                    <img
+                      src={p.imageUrl}
+                      alt={p.name}
+                      loading="lazy"
+                      className="relative block aspect-[4/5] w-full object-cover object-top"
+                    />
+                  )}
+                  <div className="relative flex items-center p-4 min-h-20">
+                    <p className="font-semibold text-sm sm:text-base leading-snug">{p.name}</p>
                   </div>
                 </li>
               ))}
