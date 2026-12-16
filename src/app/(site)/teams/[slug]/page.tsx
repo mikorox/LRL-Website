@@ -131,11 +131,21 @@ export default async function TeamDetailPage({
             <p className="text-white/60 text-sm">Partner announcements coming soon.</p>
           ) : (
             <ul className="flex flex-wrap gap-4">
-              {team.partners.map((p) => (
-                <li key={p} className="rounded-sm border border-navy-line px-4 py-2 text-sm">
-                  {p}
-                </li>
-              ))}
+              {team.partners.map((p) =>
+                p.startsWith("/uploads/") || p.startsWith("http") ? (
+                  <li
+                    key={p}
+                    className="flex h-28 w-44 items-center justify-center rounded-sm border border-navy-line bg-navy-950 p-4"
+                  >
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img src={p} alt="Team partner" loading="lazy" className="max-h-full max-w-full object-contain" />
+                  </li>
+                ) : (
+                  <li key={p} className="rounded-sm border border-navy-line px-4 py-2 text-sm">
+                    {p}
+                  </li>
+                )
+              )}
             </ul>
           )}
         </div>
